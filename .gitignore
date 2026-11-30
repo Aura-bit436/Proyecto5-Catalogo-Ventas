@@ -1,2 +1,5 @@
 DATOS/
+SALIDA/
 .ipynb_checkpoints/
+__pycache__/
+.venv/

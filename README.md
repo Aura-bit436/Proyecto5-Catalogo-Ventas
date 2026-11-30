@@ -22,5 +22,8 @@ Proyecto desarrollado con PySpark para analizar un catálogo de productos y sus 
 - Proyecto5_Catalogo_Ventas.ipynb: notebook con el desarrollo y los resultados.
 - .gitignore: evita subir la carpeta DATOS.
 
-## Autor
-Aurora García Zarazúa
+## Integrantes
+
+- Aurora García Zarazúa
+- Briana Arlette Hernández Yañez
+- Claudia Daniela Silva Álvarez
